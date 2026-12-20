@@ -1,0 +1,13 @@
+{
+  "name": "my_site",
+  "start_url": "https://example.com/list?page=1",
+  "item_selector": ".item",
+  "fields": {
+    "title": {"selector": ".title"},
+    "price": {"selector": ".price", "type": "int"},
+    "url":   {"selector": "a", "attr": "href", "type": "url"}
+  },
+  "next_page_selector": "a.next",
+  "max_pages": 5,
+  "delay_sec": 2.0
+}
