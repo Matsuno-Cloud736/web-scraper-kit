@@ -81,6 +81,7 @@ tests/          テスト (python -m unittest discover tests、ネットワー�
 
 スクレイピングを行う前に、対象サイトの利用規約と robots.txt を確認してください。
 このツールは robots.txt で禁止されたページを取得せず、アクセス間隔も空けますが、規約で自動取得が禁止されているサイトには使わないでください。
+取得した文章・画像などには著作権があります。社内での分析など法律で認められた範囲を超えて公開・再配布するときは、権利者の許可を確認してください。個人情報を含むページは、個人情報保護法に沿って扱ってください。
 デモの `books.toscrape.com` は、スクレイピングの練習用に公開されているサイトです。
 
 ## 導入先に合わせた拡張例
@@ -92,3 +93,7 @@ tests/          テスト (python -m unittest discover tests、ネットワー�
 ## 動作環境
 
 Python 3.9 以上 / requests / beautifulsoup4
+
+## ライセンス
+
+MIT License です。詳しくは [LICENSE](LICENSE) を参照してください。
